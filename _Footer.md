@@ -1,5 +1,7 @@
-#### Documentação
-Segue abaixo os links uteis do projeto:
-- Instalação do Projeto Server
+### Autores
+Este foi um trabalho desenvolvido por:
+> Bruno Belotti;
+
+> Gabriel Sousa Kraszczuk.
 
 
